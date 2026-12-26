@@ -37,6 +37,12 @@ Credits:
 
 **v1.0.0** – Initial version of Bhauri Stay, featuring the hotel directory, search, filters, sorting and interactive elements.
 
+### Licence
+
+This project is licensed under the MIT License. You are free to use, copy, modify, and distribute the code, subject to the conditions of the licence.
+
+See the [LICENSE](LICENSE) file for the full licence text.
+
 ### A small disclaimer
 
 Bhauri Stay is an independent student project and is not officially associated with IISER Bhopal. It does not handle bookings or payments.
