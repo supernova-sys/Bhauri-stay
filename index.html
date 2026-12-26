@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhauri Stay: hotels and resorts near IISER Bhopal</title>
+  <meta name="description" content="Places to stay near IISER Bhopal, with phone numbers and map links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Bhauri Stay</a>
+    <nav><a href="#stays">Stays</a><a href="#about">About</a></nav>
+  </div>
+  <div class="wrap">
+    <div class="road">
+      <button type="button" id="auto" aria-label="Honk the auto-rickshaw">
+        <svg viewBox="0 0 96 64" width="48" height="32" aria-hidden="true">
+        <path d="M8 46V24Q10 8 32 8H56Q70 9 76 26L88 34V46Z" fill="#f2b90f" stroke="#141413" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M18 18H36V32H18ZM44 18H58L66 32H44Z" fill="#f7f5f0" stroke="#141413" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="#141413" stroke="#f7f5f0" stroke-width="3"><circle cx="24" cy="50" r="10"/><circle cx="74" cy="50" r="10"/></g>
+      </svg>
+      </button>
+      <span id="honk" role="status"></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap">
+    <h1>Family coming to IISER? Here's where they can stay.</h1>
+    <p>Hotels and resorts around Bhauri and the Indore road, for parents, friends and anyone visiting campus. Call them directly or check the location on a map.</p>
+  </section>
+
+  <section class="wrap directory" id="stays">
+    <div class="controls">
+      <label class="field grow">Search
+        <input id="searchInput" type="search" placeholder="Name, area or amenity, e.g. pool">
+      </label>
+      <label class="field">Type
+        <select id="typeFilter">
+          <option value="all">All types</option><option value="hotel">Hotels</option><option value="resort">Resorts</option>
+        </select>
+      </label>
+      <label class="field">Sort by
+        <select id="sortBy">
+          <option value="listed">Listed order</option><option value="rating">Highest rated</option><option value="reviews">Most reviewed</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="resultCount" class="count" aria-live="polite">Showing 5 of 5 stays</p>
+    <ol id="hotelList" class="stays">
+      <li class="stay" data-type="resort" data-rating="44" data-reviews="448" data-words="playotel resort bhopal resort bhauri jodh, indore expressway bhauri jodh, indore expressway, near campion school, bairagarh, bhopal, mp 462030 pool wi-fi restaurant conference rooms">
+        <div class="info">
+          <h2>Playotel Resort Bhopal</h2>
+          <p>Resort, Bhauri Jodh, Indore Expressway</p>
+          <p class="meta">Pool / Wi-Fi / Restaurant / Conference rooms</p>
+        </div>
+        <div class="score">
+          <p class="stone"><b>4.4</b><small>out of 5</small></p>
+          <span>448 reviews</span>
+        </div>
+        <div class="actions">
+          <a class="btn solid" href="tel:+917529998998" aria-label="Call: Playotel Resort Bhopal">Call</a>
+          <button type="button" class="btn" popovertarget="hotel1" aria-label="Details for Playotel Resort Bhopal">Details</button>
+        </div>
+      </li>
+      <li class="stay" data-type="resort" data-rating="43" data-reviews="1448" data-words="shambhala resort resort behind campion school, bhauri shambhala resort, behind campion school, bhauri, mp 462030 pool restaurant gardens villas">
+        <div class="info">
+          <h2>Shambhala Resort</h2>
+          <p>Resort, Behind Campion School, Bhauri</p>
+          <p class="meta">Pool / Restaurant / Gardens / Villas</p>
+        </div>
+        <div class="score">
+          <p class="stone"><b>4.3</b><small>out of 5</small></p>
+          <span>1,448 reviews</span>
+        </div>
+        <div class="actions">
+          <a class="btn solid" href="tel:+919109176190" aria-label="Call: Shambhala Resort">Call</a>
+          <button type="button" class="btn" popovertarget="hotel2" aria-label="Details for Shambhala Resort">Details</button>
+        </div>
+      </li>
+      <li class="stay" data-type="resort" data-rating="46" data-reviews="109" data-words="aarya resort by gyanchand resort bhauri bypass jod bhopal indore road, bhauri bypass jod, near bapu ki kutia, bakania, bhopal, mp 462030 pool free wi-fi breakfast parking">
+        <div class="info">
+          <h2>Aarya Resort by Gyanchand</h2>
+          <p>Resort, Bhauri Bypass Jod</p>
+          <p class="meta">Pool / Free Wi-Fi / Breakfast / Parking</p>
+        </div>
+        <div class="score">
+          <p class="stone"><b>4.6</b><small>out of 5</small></p>
+          <span>109 reviews</span>
+        </div>
+        <div class="actions">
+          <a class="btn solid" href="tel:+919203405050" aria-label="Call: Aarya Resort by Gyanchand">Call</a>
+          <button type="button" class="btn" popovertarget="hotel3" aria-label="Details for Aarya Resort by Gyanchand">Details</button>
+        </div>
+      </li>
+      <li class="stay" data-type="hotel" data-rating="43" data-reviews="6" data-words="spot on hotel gyanvi palace hotel bhauri, near iiser 3, bhauri, indore-bhopal highway, bhopal bypass, near iiser bhauri, bhopal, mp 462066 free wi-fi geyser power backup ac">
+        <div class="info">
+          <h2>Spot ON Hotel Gyanvi Palace</h2>
+          <p>Hotel, Bhauri, near IISER</p>
+          <p class="meta">Free Wi-Fi / Geyser / Power backup / AC</p>
+        </div>
+        <div class="score">
+          <p class="stone"><b>4.3</b><small>out of 5</small></p>
+          <span>6 reviews</span>
+        </div>
+        <div class="actions">
+          <a class="btn solid" href="tel:+911246201611" aria-label="Call: Spot ON Hotel Gyanvi Palace">Call</a>
+          <button type="button" class="btn" popovertarget="hotel4" aria-label="Details for Spot ON Hotel Gyanvi Palace">Details</button>
+        </div>
+      </li>
+      <li class="stay" data-type="resort" data-rating="47" data-reviews="597" data-words="empire by zuper resort 11 mile, indore-bhopal road 11 mile, bhopal-indore road, bakaniya, bhopal, mp 462030 pool gym restaurant breakfast">
+        <div class="info">
+          <h2>Empire by Zuper</h2>
+          <p>Resort, 11 Mile, Indore-Bhopal Road</p>
+          <p class="meta">Pool / Gym / Restaurant / Breakfast</p>
+        </div>
+        <div class="score">
+          <p class="stone"><b>4.7</b><small>out of 5</small></p>
+          <span>597 reviews</span>
+        </div>
+        <div class="actions">
+          <a class="btn solid" href="tel:+918657313131" aria-label="Call: Empire by Zuper">Call</a>
+          <button type="button" class="btn" popovertarget="hotel5" aria-label="Details for Empire by Zuper">Details</button>
+        </div>
+      </li>
+    </ol>
+    <div id="emptyState" class="empty" hidden>
+      <p>Couldn't find anything for that.</p>
+      <button type="button" id="resetBtn" class="btn">Show all stays</button>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap split">
+      <h2>Why this list?</h2>
+      <div>
+        <p>Bhauri Stay is a small directory made by a student for people visiting IISER Bhopal. It does not take bookings or payments.</p>
+        <p>Ratings and review counts change over time. Confirm the price, availability and check-in rules by phone before you travel.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© 2026, Bhopal, Madhya Pradesh</span></div></footer>
+
+  <div class="popup" id="hotel1" popover role="dialog" aria-labelledby="title1">
+    <div class="close-row">
+      <button type="button" class="close" popovertarget="hotel1" popovertargetaction="hide" autofocus>Close</button>
+    </div>
+    <h2 id="title1">Playotel Resort Bhopal</h2>
+    <p class="sub">4.4 out of 5, 448 reviews</p>
+    <dl>
+      <dt>Address</dt>
+      <dd>Bhauri Jodh, Indore Expressway, near Campion School, Bairagarh, Bhopal, MP 462030</dd>
+      <dt>Contact</dt>
+      <dd>
+        <p>Phone: <a href="tel:+917529998998">+91 75299 98998</a></p>
+        <p><a href="https://wa.me/917529998998" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+        <p>Email: <a href="mailto:reservations@playotel.com">reservations@playotel.com</a></p>
+      </dd>
+      <dt>Amenities</dt>
+      <dd>Pool, Wi-Fi, Restaurant, Conference rooms</dd>
+      <dt>Good to know</dt>
+      <dd>It's close to Campion School. You can WhatsApp them on the same number.</dd>
+    </dl>
+    <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Playotel%20Resort%20Bhopal%2C%20Bhauri%20Jodh%2C%20Indore%20Expressway%2C%20near%20Campion%20School%2C%20Bairagarh%2C%20Bhopal%2C%20MP%20462030" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div>
+
+  <div class="popup" id="hotel2" popover role="dialog" aria-labelledby="title2">
+    <div class="close-row">
+      <button type="button" class="close" popovertarget="hotel2" popovertargetaction="hide" autofocus>Close</button>
+    </div>
+    <h2 id="title2">Shambhala Resort</h2>
+    <p class="sub">4.3 out of 5, 1,448 reviews</p>
+    <dl>
+      <dt>Address</dt>
+      <dd>Shambhala Resort, behind Campion School, Bhauri, MP 462030</dd>
+      <dt>Contact</dt>
+      <dd>
+        <p>Phone: <a href="tel:+919109176190">+91 91091 76190</a></p>
+        <p>Email: <a href="mailto:info@shambhalastay.com">info@shambhalastay.com</a></p>
+      </dd>
+      <dt>Amenities</dt>
+      <dd>Pool, Restaurant, Gardens, Villas</dd>
+      <dt>Good to know</dt>
+      <dd>It's behind Campion School and has gardens and villas.</dd>
+    </dl>
+    <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Shambhala%20Resort%2C%20Shambhala%20Resort%2C%20behind%20Campion%20School%2C%20Bhauri%2C%20MP%20462030" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div>
+
+  <div class="popup" id="hotel3" popover role="dialog" aria-labelledby="title3">
+    <div class="close-row">
+      <button type="button" class="close" popovertarget="hotel3" popovertargetaction="hide" autofocus>Close</button>
+    </div>
+    <h2 id="title3">Aarya Resort by Gyanchand</h2>
+    <p class="sub">4.6 out of 5, 109 reviews</p>
+    <dl>
+      <dt>Address</dt>
+      <dd>Bhopal Indore Road, Bhauri Bypass Jod, near Bapu Ki Kutia, Bakania, Bhopal, MP 462030</dd>
+      <dt>Contact</dt>
+      <dd>
+        <p>Phone: <a href="tel:+919203405050">+91 92034 05050</a></p>
+        <p>Second line: <a href="tel:+919203405060">+91 92034 05060</a></p>
+        <p>Email: <a href="mailto:info@aaryaresort.com">info@aaryaresort.com</a></p>
+      </dd>
+      <dt>Amenities</dt>
+      <dd>Pool, Free Wi-Fi, Breakfast, Parking</dd>
+      <dt>Good to know</dt>
+      <dd>It's fairly new, opened in November 2025.</dd>
+    </dl>
+    <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Aarya%20Resort%20by%20Gyanchand%2C%20Bhopal%20Indore%20Road%2C%20Bhauri%20Bypass%20Jod%2C%20near%20Bapu%20Ki%20Kutia%2C%20Bakania%2C%20Bhopal%2C%20MP%20462030" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div>
+
+  <div class="popup" id="hotel4" popover role="dialog" aria-labelledby="title4">
+    <div class="close-row">
+      <button type="button" class="close" popovertarget="hotel4" popovertargetaction="hide" autofocus>Close</button>
+    </div>
+    <h2 id="title4">Spot ON Hotel Gyanvi Palace</h2>
+    <p class="sub">4.3 out of 5, 6 reviews</p>
+    <dl>
+      <dt>Address</dt>
+      <dd>3, Bhauri, Indore-Bhopal Highway, Bhopal Bypass, near IISER Bhauri, Bhopal, MP 462066</dd>
+      <dt>Contact</dt>
+      <dd>
+        <p>Phone: <a href="tel:+911246201611">+91 12462 01611</a></p>
+      </dd>
+      <dt>Amenities</dt>
+      <dd>Free Wi-Fi, Geyser, Power backup, AC</dd>
+    </dl>
+    <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Spot%20ON%20Hotel%20Gyanvi%20Palace%2C%203%2C%20Bhauri%2C%20Indore-Bhopal%20Highway%2C%20Bhopal%20Bypass%2C%20near%20IISER%20Bhauri%2C%20Bhopal%2C%20MP%20462066" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div>
+
+  <div class="popup" id="hotel5" popover role="dialog" aria-labelledby="title5">
+    <div class="close-row">
+      <button type="button" class="close" popovertarget="hotel5" popovertargetaction="hide" autofocus>Close</button>
+    </div>
+    <h2 id="title5">Empire by Zuper</h2>
+    <p class="sub">4.7 out of 5, 597 reviews</p>
+    <dl>
+      <dt>Address</dt>
+      <dd>11 Mile, Bhopal-Indore Road, Bakaniya, Bhopal, MP 462030</dd>
+      <dt>Contact</dt>
+      <dd>
+        <p>Reservations: <a href="tel:+918657313131">+91 86573 13131</a></p>
+        <p>Other line: <a href="tel:+918989158000">+91 89891 58000</a></p>
+        <p>Email: <a href="mailto:empire@zuper.in">empire@zuper.in</a></p>
+      </dd>
+      <dt>Amenities</dt>
+      <dd>Pool, Gym, Restaurant, Breakfast</dd>
+      <dt>Good to know</dt>
+      <dd>It's on the main Indore-Bhopal road, at 11 Mile.</dd>
+    </dl>
+    <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Empire%20by%20Zuper%2C%2011%20Mile%2C%20Bhopal-Indore%20Road%2C%20Bakaniya%2C%20Bhopal%2C%20MP%20462030" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

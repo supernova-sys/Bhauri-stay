@@ -1,0 +1,362 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 112px;
+}
+body {
+  margin: 0;
+  background: #f7f5f0;
+  color: #141413;
+  font: 400 16px/1.55 "IBM Plex Sans", system-ui, sans-serif;
+}
+body:has(.popup:popover-open) {
+  overflow: hidden;
+}
+[hidden] {
+  display: none !important;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 2px solid #141413;
+  outline-offset: 3px;
+}
+h1, h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #f7f5f0;
+  border-bottom: 1px solid #d9d5ca;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px;
+}
+.brand {
+  font: 500 22px "Newsreader", Georgia, serif;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 24px;
+}
+nav a {
+  font-size: 14px;
+  color: #5f5e58;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #141413;
+  text-decoration: underline;
+}
+
+.intro h1 {
+  text-wrap: balance;
+}
+.intro {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 32px;
+  align-items: end;
+  padding-block: 72px 48px;
+}
+.intro h1 {
+  font-size: clamp(38px, 6.4vw, 68px);
+  letter-spacing: -0.02em;
+}
+.intro p {
+  color: #5f5e58;
+  max-width: 38ch;
+}
+
+.directory {
+  padding-bottom: 72px;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-block: 20px;
+  border-top: 1px solid #141413;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font: 400 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #5f5e58;
+  flex: 0 1 180px;
+}
+.field.grow {
+  flex: 1 1 280px;
+}
+input, select {
+  height: 44px;
+  width: 100%;
+  padding: 0 12px;
+  font: 400 15px "IBM Plex Sans", system-ui, sans-serif;
+  color: #141413;
+  background: #fff;
+  border: 1px solid #d9d5ca;
+  border-radius: 2px;
+}
+.count {
+  font: 400 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #5f5e58;
+  padding-bottom: 12px;
+}
+
+.stays {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.stay {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  border: 1px solid #d9d5ca;
+  border-radius: 4px;
+}
+.info h2 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+.info p {
+  color: #5f5e58;
+  font-size: 15px;
+}
+.info .meta {
+  font: 400 12px/1.6 "IBM Plex Mono", ui-monospace, monospace;
+  margin-top: 10px;
+}
+
+.score {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+.stone {
+  width: 68px;
+  border: 2px solid #141413;
+  border-radius: 34px 34px 2px 2px;
+  overflow: hidden;
+  text-align: center;
+  background: #fff;
+}
+.stone b {
+  display: block;
+  padding-top: 10px;
+  background: #f2b90f;
+  border-bottom: 2px solid #141413;
+  font: 500 26px/1.4 "Newsreader", Georgia, serif;
+}
+.stone small {
+  display: block;
+  padding: 3px 0;
+  font: 400 10px "IBM Plex Mono", ui-monospace, monospace;
+}
+.score span {
+  font: 400 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #5f5e58;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+.actions .btn {
+  flex: 1;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  font: 500 14px "IBM Plex Sans", system-ui, sans-serif;
+  color: #141413;
+  background: transparent;
+  border: 1px solid #141413;
+  border-radius: 2px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #141413;
+  color: #f7f5f0;
+}
+.btn.solid {
+  background: #f2b90f;
+  color: #141413;
+}
+.btn.solid:hover {
+  background: #141413;
+  color: #f7f5f0;
+}
+
+.empty {
+  padding-block: 40px;
+}
+.empty p {
+  margin-bottom: 16px;
+}
+
+.about {
+  background: #141413;
+  color: #f7f5f0;
+  padding-block: 56px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 32px;
+}
+.about h2 {
+  font-size: 36px;
+}
+.about p {
+  max-width: 56ch;
+  margin-bottom: 12px;
+  color: #d5d2c9;
+}
+.about :focus-visible {
+  outline-color: #f7f5f0;
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding-block: 24px 32px;
+  font: 400 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #5f5e58;
+}
+
+.popup {
+  width: min(540px, calc(100% - 32px));
+  max-height: 85vh;
+  padding: 28px;
+  background: #f7f5f0;
+  color: #141413;
+  border: 1px solid #141413;
+  border-radius: 2px;
+}
+.popup::backdrop {
+  background: rgba(20, 20, 19, 0.6);
+}
+.close-row {
+  text-align: right;
+}
+.close {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font: 400 13px "IBM Plex Mono", ui-monospace, monospace;
+  text-decoration: underline;
+  cursor: pointer;
+  color: #5f5e58;
+}
+.popup h2 {
+  font-size: 30px;
+}
+.sub {
+  color: #5f5e58;
+  font-size: 14px;
+  margin-top: 6px;
+}
+dl {
+  margin: 20px 0 24px;
+}
+dt {
+  font: 400 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #5f5e58;
+  border-top: 1px solid #d9d5ca;
+  padding-top: 12px;
+}
+dd {
+  margin: 4px 0 14px;
+}
+
+@media (max-width: 800px) {
+  .intro, .split {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .intro {
+    padding-block: 40px 32px;
+  }
+  .stays {
+    grid-template-columns: 1fr;
+  }
+  .stay {
+    padding: 20px;
+  }
+  .field {
+    flex: 1 1 130px;
+  }
+  .field.grow {
+    flex-basis: 100%;
+  }
+}
+
+.road {
+  position: relative;
+  height: 40px;
+  border-bottom: 8px solid #141413;
+}
+.road::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  border-top: 2px dashed #f7f5f0;
+}
+#auto {
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  line-height: 0;
+  cursor: pointer;
+}
+#honk {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  transform: translateX(-50%);
+  font: italic 400 18px "Newsreader", Georgia, serif;
+  white-space: nowrap;
+}
